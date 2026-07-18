@@ -93,7 +93,7 @@ repetir esse mesmo contorno manual em vez de `brew install --cask docker-desktop
 - [x] Trocar `MODEL_NAME` em `.env.example` para `gemma4:e2b` (2026-07-18)
 - [x] Rodar `docker compose up -d && ./scripts/pull-model.sh && ./scripts/smoke-test.sh` limpo, de ponta a ponta (2026-07-18 — `/health` e `/chat` OK, resposta real do Gemma 4 via container)
 - [x] Criar o repositório no GitHub e dar push (2026-07-18 — [ahirtonlopes/gemma-in-a-box](https://github.com/ahirtonlopes/gemma-in-a-box), branch `main` rastreando `origin/main`) — só o commit original do scaffold foi enviado; as mudanças de documentação desta sessão (planos, `.env.example`, `.gitignore`) seguem sem commit até serem revisadas
-- [ ] Cortar a release `v0.1.0` com changelog
+- [x] Cortar a release `v0.1.0` com changelog (2026-07-18 — [CHANGELOG.md](../CHANGELOG.md), [release no GitHub](https://github.com/ahirtonlopes/gemma-in-a-box/releases/tag/v0.1.0))
 - [ ] Publicar a primeira peça de conteúdo (ver `content-plan.md`, Semana 1)
 
 **Critério de aceite:** `curl localhost:8000/health` e `/chat` respondem com Gemma 4 rodando 100% em containers, a partir de um clone limpo do repo público.
