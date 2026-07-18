@@ -1,0 +1,19 @@
+# Variante GPU com vLLM (alta vazão). Requer NVIDIA Container Toolkit.
+# Uso: docker compose -f docker-compose.vllm.yml up -d
+services:
+  vllm:
+    image: vllm/vllm-openai:latest
+    container_name: gemma-vllm
+    command: ["--model", "google/gemma-2-2b-it"]
+    ports:
+      - "8001:8000"
+    environment:
+      - HUGGING_FACE_HUB_TOKEN=${HUGGING_FACE_HUB_TOKEN}
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    restart: unless-stopped

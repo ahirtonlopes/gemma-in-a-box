@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Ollama / model data
+ollama_data/
+models/*.gguf
+*.bin
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.log

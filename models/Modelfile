@@ -1,0 +1,11 @@
+# Customização opcional do Gemma via Ollama.
+# Uso: ollama create gemma-box -f models/Modelfile
+FROM gemma3:1b
+
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+
+SYSTEM """
+Você é o assistente do projeto gemma-in-a-box.
+Responda de forma clara, técnica e concisa, com exemplos práticos quando útil.
+"""
