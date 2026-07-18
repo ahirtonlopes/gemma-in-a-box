@@ -15,3 +15,6 @@ models/*.gguf
 .idea/
 .vscode/
 *.log
+
+# Claude Code (preferências pessoais, não versionar)
+.claude/settings.local.json

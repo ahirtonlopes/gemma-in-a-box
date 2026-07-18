@@ -20,3 +20,8 @@
 - [ ] Bateria de `good first issues`
 - [ ] Dev Container para contribuir sem instalar nada
 - [ ] Benchmark de tamanho de imagem (multi-stage vs. ingênuo)
+
+## v0.5 — Docker Model Runner (proposta, ver `docs/IMPLEMENTATION_PLAN.md`)
+- [ ] Perfil de compose novo servindo Gemma 4 via Docker Model Runner (GA em 2026, backend llama.cpp, aceleração Vulkan)
+- [ ] Comparativo documentado dos 3 caminhos de serving (Ollama / vLLM / Model Runner)
+- [ ] Feedback público sobre o produto — item do checklist de candidatura a Docker Captain
